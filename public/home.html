@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeZia API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 16px;
+            padding: 48px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        p {
+            color: #4a5568;
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+        .status {
+            background: #48bb78;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 32px;
+        }
+        .endpoints {
+            background: #f7fafc;
+            border-radius: 8px;
+            padding: 24px;
+            margin-top: 24px;
+        }
+        .endpoints h2 {
+            color: #2d3748;
+            font-size: 1.3em;
+            margin-bottom: 16px;
+        }
+        .endpoint-list {
+            list-style: none;
+        }
+        .endpoint-list li {
+            padding: 8px 0;
+            color: #4a5568;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        .endpoint-list li::before {
+            content: "→ ";
+            color: #667eea;
+            font-weight: bold;
+        }
+        .footer {
+            margin-top: 32px;
+            text-align: center;
+            color: #718096;
+            font-size: 0.9em;
+        }
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎌 AnimeZia API</h1>
+        <p>Anime Discovery API made with Cheerio and Express</p>
+        
+        <div class="status">
+            ✓ API is Running
+        </div>
+
+        <div class="endpoints">
+            <h2>Available Endpoints</h2>
+            <ul class="endpoint-list">
+                <li>/search - Search for anime</li>
+                <li>/popular - Get popular anime</li>
+                <li>/top-airing - Get top airing anime</li>
+                <li>/anime-movies - Get anime movies</li>
+                <li>/new-season - Get new season anime</li>
+                <li>/recent-release - Get recent releases</li>
+                <li>/anime-details/:id - Get anime details</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>Visit the <a href="https://github.com/warlordsnet/zia-api" target="_blank">GitHub repository</a> for full documentation</p>
+        </div>
+    </div>
+    
+    <script type="module">
+        import { inject } from '/@vercel/analytics/dist/index.mjs';
+        inject();
+    </script>
+</body>
+</html>
