@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to AnimeZia API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 16px;
+            padding: 48px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        h2 {
+            color: #2d3748;
+            font-size: 1.5em;
+            margin-top: 32px;
+            margin-bottom: 16px;
+        }
+        p {
+            color: #4a5568;
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+        .success-badge {
+            background: #48bb78;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 32px;
+            font-size: 1.2em;
+        }
+        .info-box {
+            background: #ebf8ff;
+            border-left: 4px solid #4299e1;
+            padding: 16px;
+            margin: 24px 0;
+            border-radius: 4px;
+        }
+        .info-box p {
+            margin: 0;
+            color: #2c5282;
+        }
+        .feature-list {
+            list-style: none;
+            margin: 16px 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            color: #4a5568;
+            display: flex;
+            align-items: center;
+        }
+        .feature-list li::before {
+            content: "✓";
+            color: #48bb78;
+            font-weight: bold;
+            margin-right: 12px;
+            font-size: 1.2em;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 24px;
+            transition: transform 0.2s;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        .footer {
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            color: #718096;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Welcome to AnimeZia API</h1>
+        
+        <div class="success-badge">
+            Successfully Deployed on Vercel!
+        </div>
+
+        <p>Your Anime Discovery API is now live and ready to serve anime data. This API provides comprehensive anime information through web scraping.</p>
+
+        <div class="info-box">
+            <p><strong>📊 Vercel Web Analytics is now enabled!</strong> Page views and visitor metrics are being tracked.</p>
+        </div>
+
+        <h2>Features</h2>
+        <ul class="feature-list">
+            <li>Search anime by title or keyword</li>
+            <li>Browse popular and top airing anime</li>
+            <li>Discover anime movies and new seasons</li>
+            <li>Access detailed anime information</li>
+            <li>Get recent releases and ongoing series</li>
+            <li>Filter by genre and categories</li>
+        </ul>
+
+        <h2>Getting Started</h2>
+        <p>The API is accessible at your Vercel deployment URL. All endpoints return JSON data that can be consumed by any frontend application.</p>
+
+        <div style="text-align: center;">
+            <a href="/" class="cta-button">View API Documentation</a>
+        </div>
+
+        <div class="footer">
+            <p>Built with Express.js, Cheerio, and deployed on Vercel</p>
+            <p style="margin-top: 8px;">For support and updates, visit the <a href="https://github.com/warlordsnet/zia-api" style="color: #667eea;">GitHub repository</a></p>
+        </div>
+    </div>
+    
+    <script type="module">
+        import { inject } from '/@vercel/analytics/dist/index.mjs';
+        inject();
+    </script>
+</body>
+</html>
